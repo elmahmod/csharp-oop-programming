@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Abstract/Abstract.csproj" Id="e7ff8dc3-6b9c-46e6-8856-3283fe188540" />
   <Project Path="AccessModifiers/AccessModifiers.csproj" Id="68eecb4f-187d-4c0f-841b-eae490df8737" />
   <Project Path="CalculatorProject/CalculatorProject.csproj" Id="7468b618-605c-4ee3-aeba-d36ca3045904" />
   <Project Path="Constructor/Constructor.csproj" Id="293d2a95-c597-4ca9-bc0e-71b65f21c342" />
