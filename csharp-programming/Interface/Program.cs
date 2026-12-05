@@ -82,6 +82,8 @@ namespace Interface
         {
             // An interface cannot be instantiated directly.
             // IPerson Person1 = new IPerson();
+
+            VehiclesSystem.Run();
         }
     }
 }
