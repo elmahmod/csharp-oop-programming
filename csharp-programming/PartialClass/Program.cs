@@ -13,6 +13,9 @@ namespace PartialClass
             MyClass obj = new MyClass();
             obj.Method1();
             obj.Method2();
+
+            MethodPartial_Person person = new MethodPartial_Person();
+            person.BirthDay();
         }
     }
 }

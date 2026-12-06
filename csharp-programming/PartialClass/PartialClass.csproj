@@ -43,6 +43,8 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="MethodPartial_Person.cs" />
+    <Compile Include="MethodPartial_person2.cs" />
     <Compile Include="MyClass.cs" />
     <Compile Include="MyClass2.cs" />
     <Compile Include="Program.cs" />
