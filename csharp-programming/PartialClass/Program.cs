@@ -10,10 +10,12 @@ namespace PartialClass
     {
         static void Main(string[] args)
         {
+            // partial class
             MyClass obj = new MyClass();
             obj.Method1();
             obj.Method2();
 
+            // partial method with patial class
             MethodPartial_Person person = new MethodPartial_Person();
             person.BirthDay();
         }
