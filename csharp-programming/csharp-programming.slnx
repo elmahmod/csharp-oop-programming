@@ -1,15 +1,27 @@
 <Solution>
-  <Project Path="Abstract/Abstract.csproj" Id="e7ff8dc3-6b9c-46e6-8856-3283fe188540" />
-  <Project Path="AccessModifiers/AccessModifiers.csproj" Id="68eecb4f-187d-4c0f-841b-eae490df8737" />
+  <Folder Name="/.NET Class Library/">
+    <Project Path="MyFirstLibraryClass/MyFirstLibraryClass.csproj" Id="689260fa-181f-4402-bc33-fb1ecd76d07e" />
+    <Project Path="TestLibraryClass/TestLibraryClass.csproj" Id="8fb5176c-8dff-40cd-b5de-72037787ca27" />
+    <Project Path="TestLibraryClass_browse/TestLibraryClass_browse.csproj" Id="1dcef0b2-dec2-455b-aed1-c52435d59cf4" />
+    <Project Path="WindowsFormsApp/WindowsFormsApp.csproj" Id="8d0897ee-2294-47e2-8edf-7c73720a752a" />
+  </Folder>
+  <Folder Name="/Contracts/">
+    <Project Path="Abstract/Abstract.csproj" Id="e7ff8dc3-6b9c-46e6-8856-3283fe188540" />
+    <Project Path="Interface/Interface.csproj" Id="a64e0237-71da-48f3-8a20-1a7e6cf8ab26" />
+  </Folder>
+  <Folder Name="/Fundamentals/">
+    <Project Path="AccessModifiers/AccessModifiers.csproj" Id="68eecb4f-187d-4c0f-841b-eae490df8737" />
+    <Project Path="Constructor/Constructor.csproj" Id="293d2a95-c597-4ca9-bc0e-71b65f21c342" />
+    <Project Path="Object/Object.csproj" Id="16343149-61f7-428c-bd39-87035f1c3139" />
+    <Project Path="Properties/Properties.csproj" Id="1f4b68c2-ae72-4b1d-9251-8d54aa09eca1" />
+  </Folder>
+  <Folder Name="/Static/">
+    <Project Path="StaticAndConstructorsExample/StaticAndConstructorsExample.csproj" Id="e153292b-3733-4ac1-a3c8-af40988ebd5e" />
+    <Project Path="StaticMembersMethods/StaticMembersMethods.csproj" Id="bb3903fd-bf53-4304-8835-6358f7365794" />
+  </Folder>
   <Project Path="CalculatorProject/CalculatorProject.csproj" Id="7468b618-605c-4ee3-aeba-d36ca3045904" />
-  <Project Path="Constructor/Constructor.csproj" Id="293d2a95-c597-4ca9-bc0e-71b65f21c342" />
   <Project Path="Inheritance/Inheritance.csproj" Id="7d3f01b6-86ec-4cf8-9bca-b10f8f28bab2" />
-  <Project Path="Interface/Interface.csproj" Id="a64e0237-71da-48f3-8a20-1a7e6cf8ab26" />
   <Project Path="NestedAndCompositionClass/NestedAndCompositionClass.csproj" Id="368c4506-d1df-42d2-9e99-d502a9e960d5" />
-  <Project Path="Object/Object.csproj" Id="16343149-61f7-428c-bd39-87035f1c3139" />
   <Project Path="PartialClass/PartialClass.csproj" Id="c4de236f-aa8a-428a-a315-94079ca0f9e1" />
-  <Project Path="Properties/Properties.csproj" Id="1f4b68c2-ae72-4b1d-9251-8d54aa09eca1" />
   <Project Path="SealedClassAndMethod/SealedClassAndMethod.csproj" Id="92198309-bbeb-44ef-a6c6-9a105e482da8" />
-  <Project Path="StaticAndConstructorsExample/StaticAndConstructorsExample.csproj" Id="e153292b-3733-4ac1-a3c8-af40988ebd5e" />
-  <Project Path="StaticMembersMethods/StaticMembersMethods.csproj" Id="bb3903fd-bf53-4304-8835-6358f7365794" />
 </Solution>
