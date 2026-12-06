@@ -29,7 +29,7 @@ namespace Object
             Console.WriteLine(person1.FullName());
 
 
-            clsPerson person2 = new clsPerson { FirstName = "ibarhim", LastName = "Ali" };
+            clsPerson person2 = new clsPerson { FirstName = "Ibarhim", LastName = "Ali" };
             Console.WriteLine(person2.FullName());
         }
     }
