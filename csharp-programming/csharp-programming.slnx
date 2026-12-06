@@ -20,6 +20,7 @@
     <Project Path="StaticMembersMethods/StaticMembersMethods.csproj" Id="bb3903fd-bf53-4304-8835-6358f7365794" />
   </Folder>
   <Project Path="CalculatorProject/CalculatorProject.csproj" Id="7468b618-605c-4ee3-aeba-d36ca3045904" />
+  <Project Path="Enums/Enums.csproj" Id="b1b3920c-e8a6-466b-b47f-8e6107202018" />
   <Project Path="Inheritance/Inheritance.csproj" Id="7d3f01b6-86ec-4cf8-9bca-b10f8f28bab2" />
   <Project Path="NestedAndCompositionClass/NestedAndCompositionClass.csproj" Id="368c4506-d1df-42d2-9e99-d502a9e960d5" />
   <Project Path="PartialClass/PartialClass.csproj" Id="c4de236f-aa8a-428a-a315-94079ca0f9e1" />
